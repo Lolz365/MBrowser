@@ -1,0 +1,59 @@
+.browser-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-bg);
+  transition: flex var(--transition-base);
+}
+
+.browser-view--split {
+  /* 75% when reader pane is open — reader pane takes remaining 25% */
+  max-width: 75%;
+}
+
+.browser-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: white;
+}
+
+.browser-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: var(--space-8);
+}
+
+.browser-empty-icon {
+  font-size: 48px;
+  opacity: 0.4;
+}
+
+.browser-empty-title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.03em;
+}
+
+.browser-empty-sub {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  max-width: 36ch;
+}
+
+.browser-empty-hint {
+  font-size: var(--text-sm);
+  color: var(--color-text-faint);
+  background: var(--color-surface);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+}
